@@ -24,3 +24,9 @@ Arraste-o para qualquer lugar da página: ao soltar, a fita o puxa de volta e el
 Os projetos ficam em `src/data.js` (`PROJECTS`). Cada um usa uma capa e um vídeo de `public/projects/`.
 Para adicionar um projeto: coloque `nome.jpg` e `nome.mp4` nessa pasta e inclua um objeto no array (título, descrição, `features`, `poster`, `video` e `href` se houver link online).
 Dica para o vídeo: `ffmpeg -i entrada.mp4 -vf "scale=1280:-2,fps=30" -an -c:v libx264 -crf 29 -movflags +faststart saida.mp4`.
+
+## Certificados
+Ficam em `src/data.js` (`CERTIFICATES`), do mais recente para o mais antigo. Cada um usa duas imagens em `public/certificates/`: a completa (`nome.jpg`) e a miniatura (`nome-thumb.jpg`, 640 px de largura).
+
+## Crachá interativo
+O crachá (`src/components/Lanyard.jsx`) fica pendurado no lugar original, no início da página, e pode ser arrastado livremente pela tela. Ao soltar, a fita o puxa de volta e ele balança até parar. O canvas 3D é uma camada fixa que deixa os cliques passarem: só o crachá é "agarrável". Ele rola junto com a página e pausa quando o início sai da tela.
