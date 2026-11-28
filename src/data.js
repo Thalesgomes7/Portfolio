@@ -6,7 +6,7 @@ export const PROFILE = {
   roles: ['Desenvolvedor Web', 'Técnico em Informática para Internet', 'Líder da turma T.I.I 15'],
   intro: 'Estudante de Informática para Internet no Senac, com foco em criar interfaces claras e aplicações que resolvem problemas reais.',
   about: [
-    'Sou estudante do curso Técnico em Informática para Internet no Senac e líder da turma T.I.I 15. Gosto de transformar ideias em produtos web funcionais, com atenção ao código e à experiência de quem usa.',
+    'Sou estudante do curso Técnico em Informática para Internet no Senac e líder da turma T.I.I 15. Gosto de transformar ideias em produtos web funcionais, Venho aprendendo o desenvolvimento do front-end, back-end, experiência de usuário, lógica de programação e modelagem de sistemas, sempre com atenção e prioridade ao código e à experiência de quem usa.',
     'Minhas principais ferramentas são JavaScript, TypeScript, HTML, CSS e Node.js, além de Git, GitHub, Postman, Vercel e Arduino.',
   ],
   // Os links abaixo abrem direto no app/serviço de cada rede.
@@ -21,6 +21,7 @@ export const PROFILE = {
   stats: [
     { label: 'PROJETOS', sub: 'Com demonstração online', n: 3 },
     { label: 'TECNOLOGIAS', sub: 'Que utilizo', n: 11 },
+    { label: 'CERTIFICADOS', sub: 'Cursos e certificações', n: 4 },
   ],
 }
 
@@ -53,5 +54,39 @@ export const PROJECTS = [
     long: 'Releitura do clássico jogo da cobrinha com identidade retrô-neon. Você coleta moedas, cresce, sobe de fase e tenta bater o próprio recorde.',
     features: ['Pontuação, moedas, fase e recorde em tempo real', 'Power-ups de velocidade, escudo e multiplicador', 'Controles pelo teclado (WASD ou setas) e pausa com a barra de espaço', 'Botão de som e tela de game over'],
     poster: M + 'neon-snake.jpg', video: M + 'neon-snake.mp4', href: 'https://thalesgomes7.github.io/Neon-Snake/',
+  },
+]
+
+const C = import.meta.env.BASE_URL + 'certificates/' // imagens ficam em public/certificates/
+
+// Do mais recente para o mais antigo. Todos os dados vêm dos próprios certificados.
+export const CERTIFICATES = [
+  {
+    title: 'Boas Práticas de Cibersegurança (Cybersecurity Awareness) na Era da IA',
+    issuer: 'IBSEC', issuerFull: 'IBSEC — Instituto Brasileiro de Cibersegurança',
+    type: 'Certificação profissional', date: '15 de novembro de 2026',
+    details: ['Categoria: Essencial', 'Código do exame: IC-SEC-1784', 'Identificador: 63ac51296ad7c5c0', 'Válido até 15/11/2029', 'Exame alinhado à ISO 17024 (ISO 17024 Ready)'],
+    image: C + 'ibsec-boas-praticas.jpg', thumb: C + 'ibsec-boas-praticas-thumb.jpg',
+  },
+  {
+    title: 'Analista SOC na Era da IA',
+    issuer: 'IBSEC', issuerFull: 'IBSEC — Instituto Brasileiro de Cibersegurança',
+    type: 'Certificação profissional', date: '14 de novembro de 2026',
+    details: ['Categoria: Essencial', 'Código do exame: IC-SOC-383', 'Identificador: b62d19c055c50fad', 'Válido até 14/11/2029', 'Exame alinhado à ISO 17024 (ISO 17024 Ready)'],
+    image: C + 'ibsec-analista-soc.jpg', thumb: C + 'ibsec-analista-soc-thumb.jpg',
+  },
+  {
+    title: 'Cibersegurança: Anatomia Clássica de um Ciberataque',
+    issuer: 'FGV Online', issuerFull: 'FGV Online — Fundação Getulio Vargas',
+    type: 'Declaração de participação', date: '12 de novembro de 2026',
+    details: ['Curso autoinstrucional', 'Nível de atualização', 'Carga horária: 9 horas'],
+    image: C + 'fgv-ciberseguranca-ataque.jpg', thumb: C + 'fgv-ciberseguranca-ataque-thumb.jpg',
+  },
+  {
+    title: 'Imersão Front-end com IA',
+    issuer: 'Alura', issuerFull: 'Alura',
+    type: 'Certificado de participação', date: '06 de abril de 2026',
+    details: ['Imersão online', 'Carga horária estimada: 4 horas'],
+    image: C + 'alura-imersao-front-end-ia.jpg', thumb: C + 'alura-imersao-front-end-ia-thumb.jpg',
   },
 ]
