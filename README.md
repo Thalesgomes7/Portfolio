@@ -13,9 +13,6 @@ npm run build    # gera a pasta dist/
 - `src/index.css`: cores (variáveis em `:root`) e estilos.
 - `src/components/Contact.jsx`: ligue o formulário a Supabase, Formspree ou EmailJS.
 
-## Publicar
-Envie para o GitHub e importe o repositório na Vercel ou na Netlify (build: `npm run build`, saída: `dist`).
-
 ## Crachá interativo
 O canvas do crachá é uma camada fixa em tela cheia (`src/components/Lanyard.jsx`). Os cliques passam através dele; só o crachá é "agarrável".
 Arraste-o para qualquer lugar da página: ao soltar, a fita o puxa de volta e ele balança. Ajuste `SEG` e `N` para uma fita mais curta ou longa.
